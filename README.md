@@ -52,10 +52,4 @@ busco:      Primer empleo full stack / back end / front end – La Serena, Santi
 
 > Próximamente: aquí van 2 o 3 proyectos propios con demo y README.
 
-## 📊 Actividad
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=M4rio-R&layout=compact&theme=transparent&hide_border=true" height="150"/>
-</p>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E86C1,100:1F3864&height=100&section=footer" width="100%"/>
